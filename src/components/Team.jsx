@@ -3,28 +3,28 @@ import { motion, useInView } from "framer-motion";
 
 const members = [
   {
-    name: "Jordan Lee",
-    initials: "JL",
-    role: "System Architect & Pipeline Lead",
+    name: "Asaad Suliman",
+    initials: "AS",
+    role: "System Architect & Scrum Master",
     avatarColor: "#7c3aed",
-    files: ["orchestrator.py", "validator.py", "schemas.py", "config.py"],
+    files: ["orchestrator.py", "validator.py", "schemas.py"],
     quote:
-      "Designed the multi-agent pipeline and the Docker-backed validator that proves every optimization works.",
+      "Designed the multi-agent pipeline and the validator that proves every optimization works.",
     accent: "#7c3aed",
   },
   {
-    name: "Marcus Reid",
-    initials: "MR",
-    role: "AI Agent Developer",
+    name: "Ibrahim Abdu Sutota",
+    initials: "IA",
+    role: "AI Agent Engineer",
     avatarColor: "#f59e0b",
     files: ["bug_detector.py", "optimizer.py", "prompts.py"],
     quote:
-      "Built the AI agents that detect bugs and generate optimized code using Gemini 2.0.",
+      "Built the bug detector and optimizer agents and the self-healing retry pipeline.",
     accent: "#f59e0b",
   },
   {
-    name: "Kai Nakamura",
-    initials: "KN",
+    name: "Omer Abdulkadir",
+    initials: "OA",
     role: "Performance & Sandbox Engineer",
     avatarColor: "#00e5ff",
     files: [
@@ -34,17 +34,17 @@ const members = [
       "Dockerfile",
     ],
     quote:
-      "Built the Docker sandbox that safely executes untrusted code and measures real performance.",
+      "Built the Docker sandbox that runs code safely and measures real performance.",
     accent: "#00e5ff",
   },
   {
-    name: "Sofia Vance",
-    initials: "SV",
-    role: "Frontend & Integration Engineer",
+    name: "Abdulkadir Khalif",
+    initials: "AK",
+    role: "Frontend & API Engineer",
     avatarColor: "#10b981",
     files: ["api/app.py", "frontend/"],
     quote:
-      "Built the React web interface and FastAPI integration that connects all agents into one product.",
+      "Built the React interface and FastAPI integration that connects all agents.",
     accent: "#10b981",
   },
 ];
