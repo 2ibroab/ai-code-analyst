@@ -40,14 +40,14 @@ Graduation project, OSTİM Technical University, 2026.
 
 | Member | Role |
 | --- | --- |
-| Asaad Suliman | (fill in) |
-| Omar Abdulkadir | (fill in) |
-| Abdulkadir Khalif | (fill in) |
-| Ibrahim Abdu Sutota | AI and knowledge engineer |
+| Asaad Suliman | System architect and Scrum Master: orchestrator, validator, schemas |
+| Omar Abdulkadir | Performance analyzer and Docker sandbox |
+| Abdulkadir Khalif | Frontend and FastAPI integration |
+| Ibrahim Abdu Sutota | AI engineer: bug detector, optimizer, prompts |
 
 ## My role (Ibrahim Abdu Sutota)
 
-- Built the **bug detector** and **optimizer** agents: real LLM calls, prompt design, and handling of malformed JSON responses.
+- Owned the **bug detector** and **optimizer** agents and the prompt layer (`core/prompts.py`): real LLM calls, prompt design, and handling of malformed JSON responses.
 - Designed the **self-healing pipeline**: when validation rejects a fix, it retries with one of 3 alternative strategies.
 - Added **streaming analysis**, folder upload and the **security-aware optimizer**.
 - Wired the FastAPI app as the main server with session persistence.
