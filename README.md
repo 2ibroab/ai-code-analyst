@@ -2,7 +2,7 @@
 
 A multi-agent AI system that finds bugs, security issues and slow code in Python, writes an optimized version, and **only accepts the fix if it is measurably faster and produces identical output**.
 
-![Screenshot of the analysis results](docs/screenshot.png)
+![Screenshot of the analysis results](tests/screenshots/test4_custom_results.png)
 
 ## Result
 
